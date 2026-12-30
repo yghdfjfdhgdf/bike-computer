@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+# Google's pose model, downloaded separately
+models/
+# your own data: settings and saved rides
+bike_settings.json
+bike_rides.json
+crash_log.txt
